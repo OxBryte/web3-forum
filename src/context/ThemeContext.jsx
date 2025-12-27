@@ -7,7 +7,17 @@ export const ThemeProvider = ({ children }) => {
   // Default ke 'dark', atau ambil dari localStorage jika ada
   const [theme, setTheme] = useState(() => {
     const storedTheme = localStorage.getItem('appTheme');
-    return storedTheme || 'dark';
+    const initialTheme = storedTheme || 'dark';
+    
+    // Apply theme immediately to prevent flash
+    const root = window.document.documentElement;
+    if (initialTheme === 'light') {
+      root.classList.remove('dark');
+    } else {
+      root.classList.add('dark');
+    }
+    
+    return initialTheme;
   });
 
   useEffect(() => {
