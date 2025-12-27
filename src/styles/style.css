@@ -44,7 +44,6 @@
   /* Main App Container background */
   .app-container {
     @apply bg-sky-gradient dark:bg-dark-sky-gradient;
-    @apply max-w-[1240px] mx-auto;
   }
   
   /* Buttons */
