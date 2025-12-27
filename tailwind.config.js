@@ -13,12 +13,12 @@ module.exports = {
       },
       colors: {
         'primary': {
-          DEFAULT: '#0260ed',
-          'dark': '#5887ff'
+          DEFAULT: '#a78bfa',       // Lilac primary
+          'dark': '#a78bfa'         // Same lilac for dark theme
         },
         'accent': {
-          DEFAULT: '#F97D3C',
-          'dark': '#ff8d54'
+          DEFAULT: '#c4b5fd',       // Lighter lilac accent
+          'dark': '#c4b5fd'         // Same accent for dark theme
         },
         
         // --- Palet Warna Adaptif ---
@@ -28,20 +28,20 @@ module.exports = {
         'light-subtle': '#718096',  // Teks sekunder mode terang
         'light-border': '#e2e8f0',  // Border mode terang
 
-        'dark-bg': '#0f172a',       // Latar belakang utama mode gelap
-        'dark-card': '#1e293b',     // Latar kartu mode gelap
-        'dark-text': '#e2e8f0',      // Teks utama mode gelap
-        'dark-subtle': '#94a3b8',    // Teks sekunder mode gelap
-        'dark-border': '#334155',   // Border mode gelap
+        'dark-bg': '#1a1625',       // Dark purple/lilac background
+        'dark-card': '#251b35',     // Darker purple/lilac card
+        'dark-text': '#e9d5ff',      // Light lilac text
+        'dark-subtle': '#c4b5fd',    // Lilac subtle text
+        'dark-border': '#4c1d95',   // Deep purple border
       },
       fontFamily: {
         sans: ["Fredoka", "Baloo 2", "Quicksand", "system-ui", "sans-serif"],
       },
       boxShadow: {
         'subtle': '0 4px 12px 0 rgba(0, 0, 0, 0.05)',
-        'subtle-dark': '0 6px 20px 0 rgba(0, 0, 0, 0.25)',
-        'accent': '0 0 20px rgba(249, 125, 60, 0.5)',
-        'primary': '0 0 20px rgba(27, 77, 193, 0.4)',
+        'subtle-dark': '0 6px 20px 0 rgba(0, 0, 0, 0.4)',
+        'accent': '0 0 20px rgba(196, 181, 253, 0.5)',
+        'primary': '0 0 20px rgba(167, 139, 250, 0.4)',
       },
       keyframes: {
         gradientShine: {
@@ -60,7 +60,7 @@ module.exports = {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'sky-gradient': 'linear-gradient(180deg, #a0d8f5 0%, #f3f6fa 100%)',
-        'dark-sky-gradient': 'radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%)',
+        'dark-sky-gradient': 'radial-gradient(ellipse at bottom, #2d1b3d 0%, #1a1625 100%)',
       }
     },
   },
