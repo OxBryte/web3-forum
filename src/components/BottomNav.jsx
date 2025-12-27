@@ -27,7 +27,8 @@ export default function BottomNav({ currentUser, hasNewAirdropNotification }) {
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 w-full px-2 sm:px-4 pb-2 lg-desktop:hidden">
-      <nav className={`h-16 px-2 grid ${gridColsClass} glassmorphism rounded-full shadow-lg shadow-black/5 dark:shadow-primary/10`}>
+      <div className="max-w-[1240px] mx-auto">
+        <nav className={`h-16 px-2 grid ${gridColsClass} glassmorphism rounded-full shadow-lg shadow-black/5 dark:shadow-primary/10`}>
         {navItems.map((item) => (
           <NavLink
             key={item.to}
@@ -63,6 +64,7 @@ export default function BottomNav({ currentUser, hasNewAirdropNotification }) {
           </NavLink>
         ))}
       </nav>
+      </div>
     </div>
   );
 }
