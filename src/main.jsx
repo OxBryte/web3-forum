@@ -36,9 +36,9 @@ createWeb3Modal({
   featuredWalletIds,
   themeMode: 'dark',
   themeVariables: {
-    '--w3m-color-mix': '#0a0a1a',
+    '--w3m-color-mix': '#1a1625',
     '--w3m-color-mix-strength': 20,
-    '--w3m-accent': '#7f5af0'
+    '--w3m-accent': '#a78bfa'
   }
 })
 
