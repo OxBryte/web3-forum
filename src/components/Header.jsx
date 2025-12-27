@@ -80,7 +80,8 @@ export default function Header({ title, currentUser, onLogout, navigateTo, onlin
 
   return (
     <div className={`fixed top-0 left-0 right-0 z-[60] px-2 sm:px-4 pt-3 transition-transform duration-300 ease-in-out ${!isHeaderVisible ? '-translate-y-full' : ''}`}>
-      <header className={`h-[var(--header-height)] px-4 flex items-center justify-between glassmorphism rounded-full shadow-lg`}>
+      <div className="max-w-[1240px] mx-auto">
+        <header className={`h-[var(--header-height)] px-4 flex items-center justify-between glassmorphism rounded-full shadow-lg`}>
         <div className="flex items-center flex-1 min-w-0">
           <img
   src="/assets/logo.png"
@@ -176,6 +177,7 @@ export default function Header({ title, currentUser, onLogout, navigateTo, onlin
           </div>
         </div>
       </header>
+      </div>
     </div>
   );
 }
