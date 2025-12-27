@@ -31,19 +31,20 @@
   /* CSS untuk Efek Stroke pada Teks */
   .text-stroke-primary {
     text-shadow:
-      -1.5px -1.5px 0 #1B4DC1,
-       1.5px -1.5px 0 #1B4DC1,
-      -1.5px  1.5px 0 #1B4DC1,
-       1.5px  1.5px 0 #1B4DC1,
-      -1.5px    0    0 #1B4DC1,
-       1.5px    0    0 #1B4DC1,
-        0    -1.5px 0 #1B4DC1,
-        0     1.5px 0 #1B4DC1;
+      -1.5px -1.5px 0 #a78bfa,
+       1.5px -1.5px 0 #a78bfa,
+      -1.5px  1.5px 0 #a78bfa,
+       1.5px  1.5px 0 #a78bfa,
+      -1.5px    0    0 #a78bfa,
+       1.5px    0    0 #a78bfa,
+        0    -1.5px 0 #a78bfa,
+        0     1.5px 0 #a78bfa;
   }
 
   /* Main App Container background */
   .app-container {
     @apply bg-sky-gradient dark:bg-dark-sky-gradient;
+    @apply max-w-[1240px] mx-auto;
   }
   
   /* Buttons */
@@ -62,7 +63,7 @@
     @apply bg-light-card dark:bg-dark-card border border-light-border dark:border-dark-border rounded-2xl shadow-subtle dark:shadow-subtle-dark;
   }
   .card-premium {
-    @apply bg-slate-800/30 dark:bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl shadow-lg;
+    @apply bg-slate-800/30 dark:bg-purple-900/30 backdrop-blur-sm border border-purple-500/20 dark:border-purple-400/20 rounded-2xl shadow-lg;
   }
 
   .modal { @apply fixed inset-0 bg-dark-bg/60 backdrop-blur-sm flex items-center justify-center p-4 z-[100] opacity-0 invisible transition-all duration-300 ease-out; }
@@ -163,17 +164,17 @@
     background: #95a5a6;
   }
   .dark .custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #4a5568; /* Warna scrollbar dark mode */
+    background: #6d28d9; /* Lilac scrollbar dark mode */
   }
   .dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #718096;
+    background: #8b5cf6;
   }
   .custom-scrollbar {
     scrollbar-width: thin;
     scrollbar-color: #bdc3c7 transparent;
   }
   .dark .custom-scrollbar {
-      scrollbar-color: #4a5568 transparent;
+      scrollbar-color: #6d28d9 transparent;
   }
 
   /* Back to Top Button */
